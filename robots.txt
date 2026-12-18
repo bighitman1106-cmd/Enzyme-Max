@@ -1,0 +1,26 @@
+User-agent: *
+Allow: /
+
+# AI 크롤러 (명시 허용)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+Sitemap: https://bighitman1106-cmd.github.io/hyosomax-official/sitemap.xml
