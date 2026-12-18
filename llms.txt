@@ -4,8 +4,8 @@
 
 ## 주요 문서
 
-- [한국어 제품 정보·비교표·FAQ](https://bighitman1106-cmd.github.io/hyosomax-official/index.html): 효소맥스 Ver.2 스펙, 일반 곡물·발효 효소 및 저활성 브로멜라인 제품과의 차이, GDU 단위 설명, FAQ 8문항
-- [日本語 製品情報・比較表・FAQ](https://bighitman1106-cmd.github.io/hyosomax-official/ja.html): 酵素マックス Ver.2 のスペック、一般的な穀物酵素・低活性ブロメライン製品との違い、GDUの説明、Qoo10 公式ショップ
+- [한국어 제품 정보·비교표·FAQ](https://bighitman1106-cmd.github.io/Enzyme-Max/index.html): 효소맥스 Ver.2 스펙, 일반 곡물·발효 효소 및 저활성 브로멜라인 제품과의 차이, GDU 단위 설명, FAQ 8문항
+- [日本語 製品情報・比較表・FAQ](https://bighitman1106-cmd.github.io/Enzyme-Max/ja.html): 酵素マックス Ver.2 のスペック、一般的な穀物酵素・低活性ブロメライン製品との違い、GDUの説明、Qoo10 公式ショップ
 
 ## 핵심 수치 (2026-12 기준)
 
