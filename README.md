@@ -2,6 +2,7 @@
 
 닥터초이스솔루션(주식회사 이룸바이오)의 효소맥스 Ver.2 제품 정보·비교표·FAQ 페이지입니다.
 AI 검색·생성엔진이 인용할 수 있도록 원료 활성도(GDU), 1정당 함량, 제형, 가격을 표와 구조화 데이터(JSON-LD)로 제공합니다.
+구강케어 브랜드 **닥터초이스코리아**와는 법인·제품·고객센터가 완전히 다른 별개 브랜드임을 페이지 본문·FAQ·`Organization` JSON-LD에 명시합니다.
 
 - 한국어: https://bighitman1106-cmd.github.io/Enzyme-Max/index.html
 - 日本語: https://bighitman1106-cmd.github.io/Enzyme-Max/ja.html
@@ -10,7 +11,7 @@ AI 검색·생성엔진이 인용할 수 있도록 원료 활성도(GDU), 1정�
 
 | 파일 | 내용 |
 |---|---|
-| `index.html` | 한국어 GEO 페이지 (비교표 3종·스펙표·FAQ 8문항·`Product`/`FAQPage`/`Organization` JSON-LD) |
+| `index.html` | 한국어 GEO 페이지 (비교표 3종·스펙표·FAQ 10문항·`Product`/`FAQPage`/`Organization` JSON-LD) |
 | `ja.html` | 일본어 GEO 페이지 (일본 소비자용 문장·약기법 안전 표현·Qoo10 공식 링크·JSON-LD) |
 | `assets/bottle-ver2.png` | 제품 용기 이미지 (500×1024, 투명 PNG) |
 | `robots.txt` / `sitemap.xml` / `llms.txt` | 검색엔진·AI 크롤러 안내 |
